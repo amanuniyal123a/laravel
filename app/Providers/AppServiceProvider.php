@@ -7,6 +7,7 @@ use App\Interfaces\LeadRepositoryInterface;
 use App\Repositories\LeadRepository;
 use App\Interfaces\PaymentGatewayInterface;
 use App\Gateways\RazorpayGateway;
+use Illuminate\Support\Facades\URL;
 class AppServiceProvider extends ServiceProvider
 {
     /**
@@ -30,6 +31,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        if (app()->environment('production')) {
+            URL::forceScheme('https');
+        }
         //
     }
 }
