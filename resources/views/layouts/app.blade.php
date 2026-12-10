@@ -1,29 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Aman Uniyal",
-  "url": "https://amanuniyal.in/",
-  "jobTitle": "PHP Laravel Backend Developer",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Ludhiana",
-    "addressRegion": "Punjab",
-    "addressCountry": "IN"
-  },
-  "knowsAbout": [
-    "PHP",
-    "Laravel",
-    "MySQL",
-    "REST APIs",
-    "Backend Development",
-    "JavaScript"
-  ]
-}
-</script>
+
 
 <head>
     <!-- Basic Meta -->
