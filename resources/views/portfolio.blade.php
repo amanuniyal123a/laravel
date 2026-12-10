@@ -542,6 +542,7 @@
               <li>REST APIs</li>
               <li>JWT</li>
               <li>Zoho Meeting API</li>
+              <li>Payment Gateways</li>
             </ul>
           </div>
 
