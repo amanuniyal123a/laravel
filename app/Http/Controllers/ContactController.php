@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Facades\Log;
 
@@ -34,7 +34,21 @@ class ContactController extends Controller
         $data = $validator->validated();
 
         try {
-            // 1. Send enquiry notification to Aman
+            $apiKey = config('services.brevo.key');
+
+            $senderEmail = config('mail.from.address');
+            $senderName = config('mail.from.name', 'Aman Uniyal');
+
+            if (!$apiKey || !$senderEmail) {
+                throw new \Exception('Brevo API key or sender email is missing.');
+            }
+
+            $brevo = Http::withHeaders([
+                'api-key' => $apiKey,
+                'accept' => 'application/json',
+            ])->timeout(20);
+
+            // 1. Admin notification
             $adminBody = "
 New Portfolio Contact Enquiry
 
@@ -47,13 +61,31 @@ Message:
 
 Submitted At: " . now()->format('d M Y, h:i A');
 
-            Mail::raw($adminBody, function ($mail) use ($data) {
-                $mail->to('amanuniyal45@gmail.com')
-                    ->replyTo($data['email'], $data['name'])
-                    ->subject('New Portfolio Enquiry - ' . $data['name']);
-            });
+            $adminResponse = $brevo->post(
+                'https://api.brevo.com/v3/smtp/email',
+                [
+                    'sender' => [
+                        'name' => $senderName,
+                        'email' => $senderEmail,
+                    ],
+                    'to' => [
+                        [
+                            'email' => 'amanuniyal45@gmail.com',
+                            'name' => 'Aman Uniyal',
+                        ],
+                    ],
+                    'replyTo' => [
+                        'email' => $data['email'],
+                        'name' => $data['name'],
+                    ],
+                    'subject' => 'New Portfolio Enquiry - ' . $data['name'],
+                    'textContent' => $adminBody,
+                ]
+            );
 
-            // 2. Send confirmation email to the visitor
+            $adminResponse->throw();
+
+            // 2. Visitor confirmation email
             $visitorBody = "
 Hi {$data['name']},
 
@@ -68,10 +100,25 @@ Aman Uniyal
 PHP Laravel Backend Developer
 ";
 
-            Mail::raw($visitorBody, function ($mail) use ($data) {
-                $mail->to($data['email'], $data['name'])
-                    ->subject('Thank You for Contacting Me!');
-            });
+            $visitorResponse = $brevo->post(
+                'https://api.brevo.com/v3/smtp/email',
+                [
+                    'sender' => [
+                        'name' => $senderName,
+                        'email' => $senderEmail,
+                    ],
+                    'to' => [
+                        [
+                            'email' => $data['email'],
+                            'name' => $data['name'],
+                        ],
+                    ],
+                    'subject' => 'Thank You for Contacting Me!',
+                    'textContent' => $visitorBody,
+                ]
+            );
+
+            $visitorResponse->throw();
 
             return response()->json([
                 'success' => true,
@@ -79,7 +126,10 @@ PHP Laravel Backend Developer
             ]);
 
         } catch (\Throwable $e) {
-            Log::error('Contact form email failed: ' . $e->getMessage());
+
+            Log::error('Brevo contact email failed', [
+                'error' => $e->getMessage(),
+            ]);
 
             return response()->json([
                 'success' => false,

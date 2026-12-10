@@ -38,5 +38,8 @@ return [
         'key' => env('RAZORPAY_KEY'),
         'secret' => env('RAZORPAY_SECRET'),
     ],
+    'brevo' => [
+        'key' => env('BREVO_API_KEY'),
+    ],
 
 ];
