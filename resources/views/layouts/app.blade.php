@@ -1,18 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Aman Uniyal — PHP & Laravel Backend Developer specializing in scalable backend applications, REST APIs, and MySQL database architecture." />
-  <meta name="keywords" content="Aman Uniyal, PHP Developer, Laravel Developer, Backend Developer, REST APIs, MySQL, Ludhiana" />
-  <meta name="author" content="Aman Uniyal" />
-  <title>@yield('title', 'Aman Uniyal | PHP & Laravel Backend Developer')</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO -->
+    <title>@yield('title', 'Aman Uniyal | PHP & Laravel Backend Developer')</title>
+
+    <meta name="description"
+          content="Aman Uniyal is a PHP and Laravel Backend Developer specializing in Laravel, PHP, MySQL, REST APIs, backend architecture and scalable web applications. Explore his portfolio and projects.">
+
+    <meta name="author" content="Aman Uniyal">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <link rel="canonical" href="@yield('canonical', url()->current())">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="@yield('og_title', 'Aman Uniyal | PHP & Laravel Backend Developer')">
+    <meta property="og:description" content="@yield('og_description', 'Explore the portfolio, skills and projects of Aman Uniyal, PHP & Laravel Backend Developer.')">
+    <meta property="og:url" content="{{ url()->current() }}">
+    <meta property="og:site_name" content="Aman Uniyal Portfolio">
+    <meta property="og:image" content="{{ asset('images/og-image.png') }}">
+    <meta property="og:image:alt" content="Aman Uniyal - PHP Laravel Backend Developer">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="@yield('og_title', 'Aman Uniyal | PHP & Laravel Backend Developer')">
+    <meta name="twitter:description" content="@yield('og_description', 'PHP Laravel Backend Developer portfolio featuring projects, skills and experience.')">
+    <meta name="twitter:image" content="{{ asset('images/og-image.png') }}">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Performance Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+          rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+
 </head>
+
 <body> 
   <style>
     .logo-icon {

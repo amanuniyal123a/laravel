@@ -50,7 +50,7 @@ class ContactController extends Controller
 
             // 1. Admin notification
             $adminBody = "
-New Portfolio Contact Enquiry
+New Contact Enquiry
 
 Name: {$data['name']}
 Email: {$data['email']}
