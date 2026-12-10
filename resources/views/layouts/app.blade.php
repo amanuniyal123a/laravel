@@ -13,16 +13,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
 </head>
-<body>
+<body> 
+  <style>
+    .logo-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+.logo-icon img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+  </style>
   <!-- Sticky Navigation Header -->
   <header class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="#home" class="nav-logo" aria-label="Aman Uniyal Home">
-        <span class="logo-icon" aria-hidden="true">
-          <i data-lucide="code-2"></i>
-        </span>
-        <span class="logo-text">Aman Uniyal</span>
+      <span class="logo-icon" aria-hidden="true">
+        <img src="{{ asset('assets/images/aman-logo.png') }}" alt="">
+      </span>
+         <span class="logo-text">Aman Uniyal</span>
+      
+
+
       </a>
 
       <button
@@ -71,9 +88,9 @@
     <div class="container footer-container">
       <div class="footer-top">
         <div class="footer-brand">
-          <span class="footer-logo-icon" aria-hidden="true">
-            <i data-lucide="code-2"></i>
-          </span>
+           <span class="logo-icon" aria-hidden="true">
+        <img src="{{ asset('assets/images/aman-logo.png') }}" alt="">
+      </span>
           <div>
             <p class="footer-name">Aman Uniyal</p>
             <p class="footer-role">Aman Uniyal | PHP Backend Developer</p>

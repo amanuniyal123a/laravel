@@ -115,19 +115,19 @@
             <img src="{{ asset('images/tech/mysql.svg') }}" alt="MySQL logo" class="tech-strip-logo" />
             <span>MySQL</span>
           </li>
-          <li class="tech-strip-item">
+          <li class="tech-strip-item tech-strip-primary">
             <img src="{{ asset('images/tech/javascript.svg') }}" alt="JavaScript logo" class="tech-strip-logo" />
             <span>JavaScript</span>
           </li>
-          <li class="tech-strip-item">
+          <li class="tech-strip-item tech-strip-primary">
             <img src="{{ asset('images/tech/jquery.svg') }}" alt="jQuery logo" class="tech-strip-logo" />
             <span>jQuery</span>
           </li>
-          <li class="tech-strip-item">
+          {{-- <li class="tech-strip-item">
             <img src="{{ asset('images/tech/tailwindcss.svg') }}" alt="Tailwind CSS logo" class="tech-strip-logo" />
             <span>Tailwind CSS</span>
-          </li>
-          <li class="tech-strip-item">
+          </li> --}}
+          <li class="tech-strip-item tech-strip-primary">
             <img src="{{ asset('images/tech/bootstrap.svg') }}" alt="Bootstrap logo" class="tech-strip-logo" />
             <span>Bootstrap</span>
           </li>
@@ -183,7 +183,7 @@
                 <i data-lucide="graduation-cap" aria-hidden="true"></i>
                 <span>Education</span>
               </span>
-              <span class="meta-value">BCA (July 2024) &bull; 7.93 CGPA</span>
+              <span class="meta-value">Graduate </span>
             </li>
             <li>
               <span class="meta-label">
@@ -213,72 +213,120 @@
 
       <div class="skills-grid">
         <!-- Backend & Architecture -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span class="skill-card-icon" aria-hidden="true">
-              <i data-lucide="server"></i>
-            </span>
-            <h3 class="skill-card-title">Backend &amp; Architecture</h3>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-pill skill-pill-featured">
-              <img src="{{ asset('images/tech/php.svg') }}" alt="PHP logo" class="tech-logo" />
-              <span>PHP 8.x</span>
-            </li>
-            <li class="skill-pill skill-pill-featured">
-              <img src="{{ asset('images/tech/php.svg') }}" alt="Core PHP logo" class="tech-logo" />
-              <span>Core PHP</span>
-            </li>
-            <li class="skill-pill skill-pill-featured">
-              <img src="{{ asset('images/tech/laravel.svg') }}" alt="Laravel logo" class="tech-logo" />
-              <span>Laravel (up to v12)</span>
-            </li>
-            <li class="skill-pill"><span>RESTful APIs</span></li>
-            <li class="skill-pill"><span>MVC Architecture</span></li>
-            <li class="skill-pill"><span>Service-Repository Architecture</span></li>
-            <li class="skill-pill"><span>Dependency Injection</span></li>
-            <li class="skill-pill"><span>Middleware</span></li>
-          </ul>
-        </div>
+      <div class="skill-card">
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="server"></i>
+        </span>
+        <h3 class="skill-card-title">Backend &amp; Architecture</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill skill-pill-featured">
+            <img src="{{ asset('images/tech/php.svg') }}"
+                 alt="PHP logo" class="tech-logo" />
+            <span>PHP 8.x</span>
+        </li>
+
+        <li class="skill-pill skill-pill-featured">
+            <img src="{{ asset('images/tech/laravel.svg') }}"
+                 alt="Laravel logo" class="tech-logo" />
+            <span>Laravel (up to v12)</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="plug" class="tech-logo"></i>
+            <span>RESTful APIs</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="layers" class="tech-logo"></i>
+            <span>MVC Architecture</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="network" class="tech-logo"></i>
+            <span>Service-Repository Architecture</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="workflow" class="tech-logo"></i>
+            <span>Dependency Injection</span>
+        </li>
+    </ul>
+</div>
 
         <!-- Database & Optimization -->
         <div class="skill-card">
-          <div class="skill-card-header">
-            <span class="skill-card-icon" aria-hidden="true">
-              <i data-lucide="database"></i>
-            </span>
-            <h3 class="skill-card-title">Database &amp; Optimization</h3>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-pill skill-pill-featured">
-              <img src="{{ asset('images/tech/mysql.svg') }}" alt="MySQL logo" class="tech-logo" />
-              <span>MySQL</span>
-            </li>
-            <li class="skill-pill"><span>Eloquent ORM</span></li>
-            <li class="skill-pill"><span>Database Schema Design</span></li>
-            <li class="skill-pill"><span>Indexing</span></li>
-            <li class="skill-pill"><span>Complex Joins</span></li>
-            <li class="skill-pill"><span>Query Optimization</span></li>
-            <li class="skill-pill"><span>Migrations</span></li>
-          </ul>
-        </div>
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="database"></i>
+        </span>
+        <h3 class="skill-card-title">Database &amp; Optimization</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill skill-pill-featured">
+            <img src="{{ asset('images/tech/mysql.svg') }}"
+                 alt="MySQL logo" class="tech-logo" />
+            <span>MySQL</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="table" class="tech-logo"></i>
+            <span>Eloquent ORM</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="network" class="tech-logo"></i>
+            <span>Database Schema Design</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="gauge" class="tech-logo"></i>
+            <span>Query Optimization</span>
+        </li>
+    </ul>
+</div>
 
         <!-- Authentication & Integrations -->
         <div class="skill-card">
-          <div class="skill-card-header">
-            <span class="skill-card-icon" aria-hidden="true">
-              <i data-lucide="shield-check"></i>
-            </span>
-            <h3 class="skill-card-title">Authentication &amp; Integrations</h3>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-pill"><span>JWT Authentication</span></li>
-            <li class="skill-pill"><span>Razorpay</span></li>
-            <li class="skill-pill"><span>Google Pay</span></li>
-            <li class="skill-pill"><span>Zoho Meeting API</span></li>
-            <li class="skill-pill"><span>Third-Party API Integrations</span></li>
-          </ul>
-        </div>
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="shield-check"></i>
+        </span>
+        <h3 class="skill-card-title">Authentication &amp; Integrations</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill">
+            <i data-lucide="key-round" class="tech-logo"></i>
+            <span>JWT Authentication</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/razorpay.svg') }}"
+                 alt="Razorpay logo" class="tech-logo" />
+            <span>Razorpay</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/googlepay.svg') }}"
+                 alt="Google Pay logo" class="tech-logo" />
+            <span>Google Pay</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="calendar-check" class="tech-logo"></i>
+            <span>Zoho Meeting API</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="plug" class="tech-logo"></i>
+            <span>Third-Party API Integrations</span>
+        </li>
+    </ul>
+</div>
 
         <!-- Frontend & UI -->
         <div class="skill-card">
@@ -322,43 +370,111 @@
         </div>
 
         <!-- Additional Frontend Exposure -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span class="skill-card-icon" aria-hidden="true">
-              <i data-lucide="layers"></i>
-            </span>
-            <h3 class="skill-card-title">Additional Frontend Exposure</h3>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-pill"><span>Next.js (Project Experience)</span></li>
-            <li class="skill-pill"><span>React.js (Basic)</span></li>
-            <li class="skill-pill">
-              <img src="{{ asset('images/tech/vuedotjs.svg') }}" alt="Vue.js logo" class="tech-logo" />
-              <span>Vue.js (Basic)</span>
-            </li>
-          </ul>
-        </div>
+      <div class="skill-card">
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="layers"></i>
+        </span>
+        <h3 class="skill-card-title">Additional Frontend Exposure</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/nextdotjs.svg') }}"
+                 alt="Next.js logo" class="tech-logo" />
+            <span>Next.js (Project Experience)</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/react.svg') }}"
+                 alt="React.js logo" class="tech-logo" />
+            <span>React.js (Basic)</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/vuedotjs.svg') }}"
+                 alt="Vue.js logo" class="tech-logo" />
+            <span>Vue.js (Basic)</span>
+        </li>
+    </ul>
+</div>
 
         <!-- Tools & Environment -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span class="skill-card-icon" aria-hidden="true">
-              <i data-lucide="wrench"></i>
-            </span>
-            <h3 class="skill-card-title">Tools &amp; Environment</h3>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-pill"><span>Postman</span></li>
-            <li class="skill-pill"><span>Composer</span></li>
-            <li class="skill-pill"><span>npm</span></li>
-            <li class="skill-pill">
-              <img src="{{ asset('images/tech/linux.svg') }}" alt="Linux logo" class="tech-logo" />
-              <span>Linux</span>
-            </li>
-            <li class="skill-pill"><span>XAMPP</span></li>
-          </ul>
-        </div>
+       <div class="skill-card">
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="wrench"></i>
+        </span>
+        <h3 class="skill-card-title">Tools &amp; Environment</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/postman.svg') }}"
+                 alt="Postman" class="tech-logo">
+            <span>Postman</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/composer.svg') }}"
+                 alt="Composer" class="tech-logo">
+            <span>Composer</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/npm.svg') }}"
+                 alt="npm" class="tech-logo">
+            <span>npm</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/linux.svg') }}"
+                 alt="Linux" class="tech-logo">
+            <span>Linux</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="server" class="tech-logo"></i>
+            <span>XAMPP</span>
+        </li>
+    </ul>
+</div>
+<div class="skill-card">
+    <div class="skill-card-header">
+        <span class="skill-card-icon" aria-hidden="true">
+            <i data-lucide="git-branch"></i>
+        </span>
+        <h3 class="skill-card-title">Version Control &amp; Deployment</h3>
+    </div>
+
+    <ul class="skill-list">
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/git.svg') }}"
+                 alt="Git" class="tech-logo">
+            <span>Git</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/github.svg') }}"
+                 alt="GitHub" class="tech-logo">
+            <span>GitHub</span>
+        </li>
+
+        <li class="skill-pill">
+            <img src="{{ asset('images/tech/cpanel.svg') }}"
+                 alt="cPanel" class="tech-logo">
+            <span>cPanel</span>
+        </li>
+
+        <li class="skill-pill">
+            <i data-lucide="server" class="tech-logo"></i>
+            <span>aaPanel</span>
+        </li>
+    </ul>
+</div>
       </div>
+
+      
     </div>
   </section>
 
@@ -734,8 +850,16 @@
 
           <div class="contact-item">
             <div class="contact-item-icon" aria-hidden="true">
-              <i data-lucide="linkedin"></i>
-            </div>
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true">
+        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM6.115 20.452H2.56V9h3.555v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+    </svg>
+</div>
             <div class="contact-item-body">
               <span class="contact-label">LinkedIn</span>
               <a
@@ -743,7 +867,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="contact-value contact-link"
-              >linkedin.com/in/aman-laravel-developer</a>
+              >Aman Uniyal</a>
             </div>
           </div>
 
@@ -772,42 +896,94 @@
               rel="noopener noreferrer"
               class="btn btn-outline btn-sm"
             >
-              <i data-lucide="linkedin" aria-hidden="true"></i>
-              <span>Connect on LinkedIn</span>
+               <i data-lucide="linkedin" aria-hidden="true"></i>
+              <span> LinkedIn</span>
             </a>
           </div>
         </div>
 
-        <!-- Contact Form Card -->
-        <div class="contact-form-card">
-          <form id="contactForm" class="contact-form" novalidate>
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" placeholder="Enter your name" required />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Your Email</label>
-              <input type="email" id="email" name="email" placeholder="Enter your email" required />
-            </div>
-
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4" placeholder="Write your message regarding a role or project..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-block">
-              <i data-lucide="send" aria-hidden="true"></i>
-              <span>Send Message</span>
-            </button>
-
-            <p class="form-disclaimer">
-              Note: This form is frontend-only until a mail backend is connected. For an immediate response, please call, email, or connect via LinkedIn.
-            </p>
-
-            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
-          </form>
+       
+<div class="contact-form-card">
+   <form
+    id="contactForm"
+    class="contact-form"
+    action="{{ route('contact.send') }}"
+    method="POST"
+    novalidate
+>
+    @csrf
+        <!-- Name -->
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+            />
+            <small class="field-error" id="nameError"></small>
         </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+            />
+            <small class="field-error" id="emailError"></small>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91 98765 43210"
+                autocomplete="tel"
+            />
+            <small class="field-error" id="phoneError"></small>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message regarding a role or project..."
+            ></textarea>
+            <small class="field-error" id="messageError"></small>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn-primary btn-block" id="contactSubmit">
+            <i data-lucide="send" aria-hidden="true"></i>
+            <span>Send Message</span>
+        </button>
+
+        <p class="form-disclaimer">
+            Note: This form is frontend-only until a mail backend is connected.
+            For an immediate response, please call, email, or connect via LinkedIn.
+        </p>
+
+        <div
+            id="formFeedback"
+            class="form-feedback"
+            role="status"
+            aria-live="polite">
+        </div>
+
+    </form>
+</div>
+
       </div>
     </div>
   </section>
@@ -880,4 +1056,254 @@
       </div>
     </div>
   </div>
+  <script>
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+
+    const name = document.getElementById('name');
+    const email = document.getElementById('email');
+    const phone = document.getElementById('phone');
+    const message = document.getElementById('message');
+
+    const submitBtn = document.getElementById('contactSubmit');
+    const feedback = document.getElementById('formFeedback');
+
+    const fields = [
+        { input: name, error: document.getElementById('nameError') },
+        { input: email, error: document.getElementById('emailError') },
+        { input: phone, error: document.getElementById('phoneError') },
+        { input: message, error: document.getElementById('messageError') }
+    ];
+
+    // Show field error
+    function showError(input, errorElement, text) {
+        errorElement.textContent = text;
+        input.classList.add('input-error');
+        input.classList.remove('input-valid');
+    }
+
+    // Clear field error
+    function showValid(input, errorElement) {
+        errorElement.textContent = '';
+        input.classList.remove('input-error');
+        input.classList.add('input-valid');
+    }
+
+    // Name validation
+    function validateName() {
+        const value = name.value.trim();
+
+        if (!value) {
+            showError(name, fields[0].error, 'Please enter your name.');
+            return false;
+        }
+
+        if (value.length < 2) {
+            showError(name, fields[0].error, 'Name must contain at least 2 characters.');
+            return false;
+        }
+
+        if (!/^[a-zA-Z\s.'-]+$/.test(value)) {
+            showError(name, fields[0].error, 'Please enter a valid name.');
+            return false;
+        }
+
+        showValid(name, fields[0].error);
+        return true;
+    }
+
+    // Email validation
+    function validateEmail() {
+        const value = email.value.trim();
+
+        if (!value) {
+            showError(email, fields[1].error, 'Please enter your email address.');
+            return false;
+        }
+
+        const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+        if (!pattern.test(value)) {
+            showError(email, fields[1].error, 'Please enter a valid email address.');
+            return false;
+        }
+
+        showValid(email, fields[1].error);
+        return true;
+    }
+
+    // Phone validation
+    function validatePhone() {
+        const value = phone.value.trim();
+
+        if (!value) {
+            showError(phone, fields[2].error, 'Please enter your phone number.');
+            return false;
+        }
+
+        if (!/^[0-9+\-\s()]+$/.test(value)) {
+            showError(phone, fields[2].error, 'Please enter a valid phone number.');
+            return false;
+        }
+
+        const digits = value.replace(/\D/g, '');
+
+        if (digits.length < 7 || digits.length > 15) {
+            showError(phone, fields[2].error, 'Phone number must contain 7 to 15 digits.');
+            return false;
+        }
+
+        showValid(phone, fields[2].error);
+        return true;
+    }
+
+    // Message validation
+    function validateMessage() {
+        const value = message.value.trim();
+
+        if (!value) {
+            showError(message, fields[3].error, 'Please enter your message.');
+            return false;
+        }
+
+        if (value.length < 10) {
+            showError(message, fields[3].error, 'Message must contain at least 10 characters.');
+            return false;
+        }
+
+        if (value.length > 3000) {
+            showError(message, fields[3].error, 'Message cannot exceed 3000 characters.');
+            return false;
+        }
+
+        showValid(message, fields[3].error);
+        return true;
+    }
+
+    // Live validation while typing
+    name.addEventListener('input', validateName);
+    email.addEventListener('input', validateEmail);
+    phone.addEventListener('input', validatePhone);
+    message.addEventListener('input', validateMessage);
+
+    // AJAX form submission
+    form.addEventListener('submit', async function (event) {
+
+        event.preventDefault();
+
+        feedback.textContent = '';
+        feedback.className = 'form-feedback';
+
+        const validationResults = [
+            validateName(),
+            validateEmail(),
+            validatePhone(),
+            validateMessage()
+        ];
+
+        if (validationResults.includes(false)) {
+
+            const firstInvalid = fields.find(
+                field => field.error.textContent !== ''
+            );
+
+            if (firstInvalid) {
+                firstInvalid.input.focus();
+            }
+
+            return;
+        }
+
+        const originalButton = submitBtn.innerHTML;
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span>Sending...</span>';
+
+        try {
+
+            const token = form.querySelector('[name="_token"]').value;
+
+            const response = await fetch(form.action, {
+                method: 'POST',
+                headers: {
+                    'X-CSRF-TOKEN': token,
+                    'Accept': 'application/json',
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: new FormData(form)
+            });
+
+            const result = await response.json();
+
+            // Laravel validation errors
+            if (response.status === 422 && result.errors) {
+
+                Object.entries(result.errors).forEach(([field, errors]) => {
+
+                    const input = document.getElementById(field);
+                    const errorElement = document.getElementById(field + 'Error');
+
+                    if (input && errorElement) {
+                        showError(input, errorElement, errors[0]);
+                    }
+
+                });
+
+                feedback.textContent = result.message || 'Please correct the highlighted fields.';
+                feedback.classList.add('error');
+
+                const firstInvalid = fields.find(
+                    field => field.error.textContent !== ''
+                );
+
+                if (firstInvalid) {
+                    firstInvalid.input.focus();
+                }
+
+                return;
+            }
+
+            if (!response.ok || !result.success) {
+                throw new Error(result.message || 'Unable to send your message.');
+            }
+
+            // Email sent successfully
+            feedback.textContent = result.message;
+            feedback.classList.add('success');
+
+            form.reset();
+
+            fields.forEach(field => {
+                field.input.classList.remove('input-error', 'input-valid');
+                field.error.textContent = '';
+            });
+
+        } catch (error) {
+
+            console.error('Contact form error:', error);
+
+            feedback.textContent =
+                error.message || 'Something went wrong. Please try again.';
+
+            feedback.classList.add('error');
+
+        } finally {
+
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalButton;
+
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+
+        }
+
+    });
+
+});
+
+  </script>
 @endsection
