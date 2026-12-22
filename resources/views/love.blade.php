@@ -38,7 +38,7 @@
         'caption'         => 'sirf tera 🤍',
         'message'         => "Pyaare babu mera, love u mera babu. Hamesha tumhare saath — tera {$senderName} 🫂💖",
         'gif'             => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGppbGRuajZudTA1NmUxaHJ1YmhzOWdxMTJpYzA4ZW55OWw1Zm9sNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/t8xgPfC5oNIRMrNooe/giphy.gif', // Jawan (Chaleya) — Happy SRK romance
-        'noteLabel'       => "{$senderName} ke liye ek chhota sa note likho (zaroori hai) 🥹",
+        'noteLabel'       => "Chalo ab {$senderName} ke liye ek chhota sa note likho (zaroori hai) 🥹",
         'notePlaceholder' => 'Enter message here ... 🤍',
         'sendNoteLabel'   => 'Note bhejo 💌',
         'restartLabel'    => 'Phir se padho 🔁',
