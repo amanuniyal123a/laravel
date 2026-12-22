@@ -29,65 +29,7 @@
 
     $typeSpeed = 52;
     $floaters  = ['💌', '🌼', '🤍', '✨', '🕊️', '🌷'];
-
-    $slides = [
-        [
-            'heading' => "Love you mera {$recipientName} 🤍",
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif', // Chennai Express — Meenamma
-            'caption' => 'note no. 01',
-            'lines'   => ['Sabse pehle toh I love you mera babu 🤍 Par jab tu door hoti hai na aur baat nahi karti, toh mera man bahut udas ho jata hai. 🥺😔'],
-            'button'  => 'Aage padho 💌',
-        ],
-        [
-            'heading' => 'Babu... ',
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif', // K3G — Dramatic sad SRK
-            'caption' => 'note no. 02',
-            'lines'   => ['Meri baatoon ka bura mat mannna babu.. Ma nhi chahta hoon ki meri wjh se tughe koi taklif ya pareshani ho.😔'],
-            'button'  => 'Ek aur note 🤍',
-        ],
-        [
-            'heading' => 'Dil se sorry 🙏😊',
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif', // DDLJ — Raj / SRK classic charm
-            'caption' => 'note no. 03',
-            'lines'   => ['Babbu agar tujhe meri kisi bhi baat ka bura laga ho toh please sorry. 🥺🌷'],
-            'button'  => 'Aage padho 💭',
-        ],
-        [
-            'heading' => "{$recipientName}… 💭",
-            'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif', // Om Shanti Om — Funny dramatic SRK hair flip
-            'caption' => 'note no. 04',
-            'lines'   => ['Ye kahawat toh sach hai yaar, maine samjha hai — "khali dimag shaitan ka ghar hota hai" — shayad tabhi main aisa behave kar raha hoon babu. 😅😔'],
-            'button'  => 'Ek aur baat 🥺',
-        ],
-        [
-            'heading' => "Miss you bahut zyada 🥺",
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif', // Dil Se — SRK romantic hug
-            'caption' => 'note no. 05',
-            'lines'   => ['Tujhe bahut zyada miss kar raha hoon babu… Missing those hugs 😔'],
-            'button'  => 'Bas ek aakhiri baat 💌',
-        ],
-        [
-            'type'     => 'finale',
-            'heading'  => "{$recipientName} 🥺",
-            'gif'      => 'https://media.giphy.com/media/l2SpT86lEewI5YqUo/giphy.gif', // Dilwale — SRK & Kajol
-            'caption'  => 'note no. 06',
-            'lines'    => ['Babu koi bhi baat agar ho na jo tujhe pareshan kar rahi ho toh please bata dena. Ok bachaa ? Aur han babu gussa toh nhi ha na tu ?🫂🤍'],
-            'yesLabel' => 'Love you too 🤍🫂',
-            'noLabels' => [
-                'Thoda hoon 😅',
-                'Maan ja babuu… ab kya jaan logi? 🙈',
-                'Ye mera style hai… sorry bolne ka 😅',
-                'Control babuu, control… itna gussa? 🌷',
-                'Acha… ab toh jadoo ki jhappi de do 🫂',
-                'All izz well… bas tu smile kar de 💫',
-                'Galti ho gayi… ab pyaar double milega 😊',
-                'Seh lenge thoda… par please maan ja 🥺',
-                'Kuch kuch hota hai babuu, tum nahi samjhogi 🤍',
-                'Abey maan ja na… itni bhi kya narazgi 💌',
-                'Palat… aur hass de meri jaan 🥹',
-            ],
-        ],
-    ];
+ 
 
     $forgivenState = [
         'heading'         => "Love you hamesha, {$recipientName} 🥹❤️",
@@ -99,6 +41,86 @@
         'sendNoteLabel'   => 'Note bhejo 💌',
         'restartLabel'    => 'Phir se padho 🔁',
     ];
+
+
+$slides = [
+    [
+        'heading' => "Love you mera {$recipientName} 🤍",
+        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif',
+        'caption' => 'note no. 01',
+        'lines'   => [
+            'Jab tu door hoti hai na aur tujhse baat nahi ho pati, toh mera mann bahut udaas ho jata hai. 🥺😔'
+        ],
+        'button'  => 'Aage padho 💌',
+    ],
+
+    [
+        'heading' => 'Miss you bahut zyada 🥺',
+        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif',
+        'caption' => 'note no. 02',
+        'lines'   => [
+            'Tujhe bahut zyada miss kar raha hoon babu... Sach mein, kabhi-kabhi bas tera saath aur tujhse baatein karne ka mann karta hai. Miss U too much babuu. 🥺🤍'
+        ],
+        'button'  => 'Ek aur note 💌',
+    ],
+
+    [
+        'heading' => 'Babu... ek baat puchun? 🥺',
+        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif',
+        'caption' => 'note no. 03',
+        'lines'   => [
+            'Babu, meri baaton ka bura toh nahi lagta na? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. Teri khushi mere liye bahut important hai. 🤍'
+        ],
+        'button'  => 'Dil ki baat ❤️',
+    ],
+
+    [
+        'heading' => 'Dil se sorry babuu 🙏',
+        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif',
+        'caption' => 'note no. 04',
+        'lines'   => [
+            'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii. 🥺🌷'
+        ],
+        'button'  => 'Ek aakhri baat 🤍',
+    ],
+
+    [
+        'heading' => "{$recipientName}… 💭",
+        'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif',
+        'caption' => 'note no. 05',
+        'lines'   => [
+            'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔',
+            'Bas babu, main chahta hoon ki hum ek doosre se har baat share karein aur kabhi koi confusion ya doubt apne beech na rakhein. 🫂🤍'
+        ],
+        'button'  => 'Ab meri baat suno ❤️',
+    ],
+
+    [
+        'type'     => 'finale',
+        'heading'  => "{$recipientName} 🥺",
+        'gif'      => 'https://media.giphy.com/media/l2SpT86lEewI5YqUo/giphy.gif',
+        'caption'  => 'note no. 06',
+        'lines'    => [
+            'Babu, koi bhi baat ho jo tujhe pareshan kar rahi ho, toh please mujhse share kar lena. Main hamesha teri baat sunne ke liye hoon. ❤️',
+            'Aur haan babu, gussa toh nahi hai na mujhse? 🥺🫂'
+        ],
+        'yesLabel' => 'Love you too 🤍🫂',
+        'noLabels' => [
+            'Thoda hoon 😅',
+            'Maan ja babuu… ab kya jaan logi? 🙈',
+            'Ye mera style hai… sorry bolne ka 😅',
+            'Control babuu, control… itna gussa? 🌷',
+            'Achha… ab toh jadoo ki jhappi de do 🫂',
+            'All izz well… bas tu smile kar de 💫',
+            'Galti ho gayi… ab pyaar double milega 😊',
+            'Seh lenge thoda… par please maan ja 🥺',
+            'Kuch Kuch Hota Hai babuu, tum nahi samjhogi 🤍',
+            'Ab maan bhi ja na… itni bhi kya narazgi? 💌',
+            'Palat… aur hass de meri jaan 🥹',
+        ],
+    ],
+];
+
 @endphp
 <!DOCTYPE html>
 <html lang="en">
