@@ -29,7 +29,9 @@
 
     $typeSpeed = 52;
     $floaters  = ['💌', '🌼', '🤍', '✨', '🕊️', '🌷'];
- 
+
+    // Background Music Path (place your file in public/audio/let_her_go.mp3)
+    $musicUrl  = asset('audio/let_her_go.mp3');
 
     $forgivenState = [
         'heading'         => "Love you hamesha mera, {$recipientName} 🥹❤️",
@@ -42,85 +44,78 @@
         'restartLabel'    => 'Phir se padho 🔁',
     ];
 
-
-$slides = [
-    [
-        'heading' => "Love you mera {$recipientName} 🤍",
-        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif',
-        'caption' => 'note no. 01',
-        'lines'   => [
-            'Jab tu door hoti hai na aur tujhse baat nahi ho pati, toh mera mann bahut udaas ho jata hai. 🥺😔'
+    $slides = [
+        [
+            'heading' => "Love you mera {$recipientName} 🤍",
+            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif',
+            'caption' => 'note no. 01',
+            'lines'   => [
+                'Jab tu door hoti hai na aur tujhse baat nahi ho pati, toh mera mann bahut udaas ho jata hai. 🥺😔'
+            ],
+            'button'  => 'Aage padho 💌',
         ],
-        'button'  => 'Aage padho 💌',
-    ],
-
-    [
-        'heading' => 'Miss you bahut zyada 🥺',
-        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif',
-        'caption' => 'note no. 02',
-        'lines'   => [
-            'Tujhe bahut zyada miss kar raha hoon babu... Sach mein, kabhi-kabhi bas tera saath aur tujhse baatein karne ka mann karta hai. Miss U too much babuu. 🥺🤍'
+        [
+            'heading' => 'Miss you bahut zyada 🥺',
+            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif',
+            'caption' => 'note no. 02',
+            'lines'   => [
+                'Tujhe bahut zyada miss kar raha hoon babu... Sach mein, kabhi-kabhi bas tera saath aur tujhse baatein karne ka mann karta hai. Miss U too much babuu. 🥺🤍'
+            ],
+            'button'  => 'Ek aur note 💌',
         ],
-        'button'  => 'Ek aur note 💌',
-    ],
-
-    [
-        'heading' => 'Babu... ek baat puchun? 🥺',
-        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif',
-        'caption' => 'note no. 03',
-        'lines'   => [
-            'Babu, meri baaton ka bura toh nahi lagta na? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. Teri khushi mere liye bahut important hai. 🤍'
+        [
+            'heading' => 'Babu... ek baat puchun? 🥺',
+            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif',
+            'caption' => 'note no. 03',
+            'lines'   => [
+                'Babu, meri baaton ka bura toh nahi lagta na? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. Teri khushi mere liye bahut important hai. 🤍'
+            ],
+            'button'  => 'Dil ki baat ❤️',
         ],
-        'button'  => 'Dil ki baat ❤️',
-    ],
-
-    [
-        'heading' => 'Dil se sorry babuu 🙏',
-        'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif',
-        'caption' => 'note no. 04',
-        'lines'   => [
-            'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii. 🥺🌷'
+        [
+            'heading' => 'Dil se sorry babuu 🙏',
+            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif',
+            'caption' => 'note no. 04',
+            'lines'   => [
+                'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii. 🥺🌷'
+            ],
+            'button'  => 'Ek aakhri baat 🤍',
         ],
-        'button'  => 'Ek aakhri baat 🤍',
-    ],
-
-    [
-        'heading' => "{$recipientName}… 💭",
-        'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif',
-        'caption' => 'note no. 05',
-        'lines'   => [
-            'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔',
-            'Bas babu, main chahta hoon ki hum ek doosre se har baat share karein aur kabhi koi confusion ya doubt apne beech na rakhein. 🫂🤍'
+        [
+            'heading' => "{$recipientName}… 💭",
+            'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif',
+            'caption' => 'note no. 05',
+            'lines'   => [
+                'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔',
+                'Bas babu, main chahta hoon ki hum ek doosre se har baat share karein aur kabhi koi confusion ya doubt apne beech na rakhein. 🫂🤍'
+            ],
+            'button'  => 'Ab meri baat suno ❤️',
         ],
-        'button'  => 'Ab meri baat suno ❤️',
-    ],
-
-    [
-        'type'     => 'finale',
-        'heading'  => "{$recipientName} 🥺",
-        'gif'      => 'https://media.giphy.com/media/l2SpT86lEewI5YqUo/giphy.gif',
-        'caption'  => 'note no. 06',
-        'lines'    => [
-            'Babu, koi bhi baat ho jo tujhe pareshan kar rahi ho, toh please mujhse share kar lena. Main hamesha teri baat sunne ke liye hoon. ❤️',
-            'Aur haan babu, gussa toh nahi hai na mujhse? 🥺🫂'
+        [
+            'type'     => 'finale',
+            'heading'  => "{$recipientName} 🥺",
+            'gif'      => 'https://media.giphy.com/media/l2SpT86lEewI5YqUo/giphy.gif',
+            'caption'  => 'note no. 06',
+            'lines'    => [
+                'Babu, koi bhi baat ho jo tujhe pareshan kar rahi ho, toh please mujhse share kar lena. Main hamesha teri baat sunne ke liye hoon. ❤️',
+                'Aur haan babu, gussa toh nahi hai na mujhse? 🥺🫂'
+            ],
+            'yesLabel' => 'Love you too 🤍🫂',
+            'noLabels' => [
+                'Thoda hoon 😅',
+                'Maan ja babuu… ab kya jaan logi? 🙈',
+                'Ye mera style hai… sorry bolne ka 😅',
+                'Control babuu, control… itna gussa? 🌷',
+                'Achha… ab toh jadoo ki jhappi de do 🫂',
+                'All izz well… bas tu smile kar de 💫',
+                'Galti ho gayi… ab pyaar double milega 😊',
+                'Seh lenge thoda… par please maan ja 🥺',
+                'Kuch Kuch Hota Hai babuu, tum nahi samjhogi 🤍',
+                'Ab maan bhi ja na… itni bhi kya narazgi? 💌',
+                'Palat… aur hass de meri jaan 🥹',
+            ],
         ],
-        'yesLabel' => 'Love you too 🤍🫂',
-        'noLabels' => [
-            'Thoda hoon 😅',
-            'Maan ja babuu… ab kya jaan logi? 🙈',
-            'Ye mera style hai… sorry bolne ka 😅',
-            'Control babuu, control… itna gussa? 🌷',
-            'Achha… ab toh jadoo ki jhappi de do 🫂',
-            'All izz well… bas tu smile kar de 💫',
-            'Galti ho gayi… ab pyaar double milega 😊',
-            'Seh lenge thoda… par please maan ja 🥺',
-            'Kuch Kuch Hota Hai babuu, tum nahi samjhogi 🤍',
-            'Ab maan bhi ja na… itni bhi kya narazgi? 💌',
-            'Palat… aur hass de meri jaan 🥹',
-        ],
-    ],
-];
-
+    ];
 @endphp
 <!DOCTYPE html>
 <html lang="en">
@@ -320,6 +315,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); o
 .tool:disabled { opacity: 0.42; cursor: default; transform: none; }
 #back { left: max(12px, env(safe-area-inset-left) + 8px); }
 #pause { right: max(12px, env(safe-area-inset-right) + 8px); }
+#musicToggle { right: max(64px, env(safe-area-inset-right) + 60px); }
 
 .top-pill {
     position: fixed;
@@ -716,6 +712,9 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: n
 </head>
 <body class="locked">
 
+<!-- Background Music -->
+<audio id="bgMusic" src="{{ $musicUrl }}" loop preload="auto"></audio>
+
 <!-- Strict Name-Only Popup (opens immediately on load) -->
 <div class="gate-backdrop" id="nameGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
     <form class="gate-card" id="gateForm" novalidate>
@@ -741,6 +740,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: n
     <div class="drift" id="drift" aria-hidden="true"></div>
     <button class="tool" id="back" aria-label="Previous note" title="Previous note">←</button>
     <div class="top-pill" id="counter" aria-live="polite">01 / 06</div>
+    <button class="tool" id="musicToggle" aria-label="Toggle music" aria-pressed="true" title="Music On/Off">🔊</button>
     <button class="tool" id="pause" aria-label="Pause" aria-pressed="false" title="Pause / Play">⏸</button>
 
     <main class="envelope">
@@ -786,6 +786,64 @@ const fallback = 'data:image/svg+xml,' + encodeURIComponent(
 let index = 0, timer, paused = false, busy = false, finishTyping = null, inFinaleDone = false, activeArenaClamp = null;
 let visitorName = '';
 
+// Background Music Controls
+const bgMusic = $('bgMusic');
+const musicBtn = $('musicToggle');
+const TARGET_VOLUME = 0.35; // Soft volume under the typewriter
+let musicEnabled = true;
+let fadeTimer = null;
+
+function fadeInMusic() {
+    if (!bgMusic) return;
+    clearInterval(fadeTimer);
+    bgMusic.volume = 0.02;
+    fadeTimer = setInterval(() => {
+        if (bgMusic.volume < TARGET_VOLUME - 0.02) {
+            bgMusic.volume = Math.min(TARGET_VOLUME, bgMusic.volume + 0.02);
+        } else {
+            bgMusic.volume = TARGET_VOLUME;
+            clearInterval(fadeTimer);
+        }
+    }, 100);
+}
+
+function startMusic() {
+    if (!bgMusic) return;
+    bgMusic.muted = false;
+    const playPromise = bgMusic.play();
+    if (playPromise !== undefined) {
+        playPromise.then(() => {
+            musicEnabled = true;
+            if (musicBtn) {
+                musicBtn.textContent = '🔊';
+                musicBtn.setAttribute('aria-pressed', 'true');
+            }
+            fadeInMusic();
+        }).catch(() => {
+            musicEnabled = false;
+            if (musicBtn) {
+                musicBtn.textContent = '🔇';
+                musicBtn.setAttribute('aria-pressed', 'false');
+            }
+        });
+    }
+}
+
+if (musicBtn) {
+    musicBtn.onclick = () => {
+        if (!bgMusic) return;
+        if (bgMusic.paused) {
+            startMusic();
+        } else {
+            clearInterval(fadeTimer);
+            bgMusic.pause();
+            musicEnabled = false;
+            musicBtn.textContent = '🔇';
+            musicBtn.setAttribute('aria-pressed', 'false');
+        }
+    };
+}
+
 function el(tag, cls, text) {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -829,6 +887,12 @@ $('gateForm').addEventListener('submit', async e => {
         return;
     }
 
+    // Unlock audio immediately inside the user gesture (critical for iOS Safari)
+    if (bgMusic && bgMusic.paused) {
+        bgMusic.muted = true;
+        bgMusic.play().catch(() => {});
+    }
+
     err.textContent = '';
     btn.disabled = true;
     btn.textContent = 'Please wait...';
@@ -850,13 +914,16 @@ $('gateForm').addEventListener('submit', async e => {
             $('nameGate').remove();
             document.body.classList.remove('locked');
             $('app').removeAttribute('aria-hidden');
+            startMusic();
             render();
         } else {
+            if (bgMusic) bgMusic.pause();
             err.textContent = data.message || 'Could not continue. Please try again.';
             btn.disabled = false;
             btn.textContent = 'Confirm';
         }
     } catch {
+        if (bgMusic) bgMusic.pause();
         err.textContent = 'Network error. Please try again.';
         btn.disabled = false;
         btn.textContent = 'Confirm';
@@ -1181,6 +1248,13 @@ $('pause').onclick = e => {
     e.currentTarget.textContent = paused ? '▶' : '⏸';
     e.currentTarget.setAttribute('aria-label', paused ? 'Play' : 'Pause');
     e.currentTarget.setAttribute('aria-pressed', paused);
+    if (bgMusic) {
+        if (paused) {
+            bgMusic.pause();
+        } else if (musicEnabled) {
+            bgMusic.play().catch(() => {});
+        }
+    }
     logEvent(paused ? 'paused' : 'resumed', null, index + 1);
 };
 
