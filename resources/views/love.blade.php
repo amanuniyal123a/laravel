@@ -33,11 +33,11 @@
     // Background Music Path (place your file in public/audio/let_her_go.mp3)
     $musicUrl  = asset('audio/let_her_go.mp3');
 
-    $forgivenState = [
+   $forgivenState = [
         'heading'         => "Love you hamesha mera, {$recipientName} 🥹❤️",
         'caption'         => 'sirf tera 🤍',
         'message'         => "Pyaare babu mera, love u mera babu. Always with You — tera {$senderName} 🫂💖",
-        'gif'             => 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3enEyNTQ3MHZzZzU1dGV0Y3dwYXltdmg3amZ6aWg3bHlrdDJ0aHp6MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ghj8H8y7AgqEia4yLH/giphy.gif', // Jawan (Chaleya) — Happy SRK romance
+        'gif'             => asset('gifs/done.webp'), // Jawan (Chaleya) — Happy SRK romance
         'noteLabel'       => "Add a note here ❤️❤️ ",
         'notePlaceholder' => 'Enter message here ... 🤍',
         'sendNoteLabel'   => 'Note bhejo 💌',
@@ -47,7 +47,7 @@
     $slides = [
         [
             'heading' => "Love you mera {$recipientName} 🤍",
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif',
+            'gif'     => asset('gifs/note1.webp'),
             'caption' => 'note no. 01',
             'lines'   => [
                 'Jab tu door hoti hai na aur tujhse baat nahi hoti, toh mera mann bahut udaas ho jata hai. 🥺😔'
@@ -56,7 +56,7 @@
         ],
         [
             'heading' => 'Miss you bahut zyada 🥺',
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif',
+            'gif'     => asset('gifs/note2.webp'),
             'caption' => 'note no. 02',
             'lines'   => [
                 'Tujhe bahut zyada miss kar raha hoon babu... Sach mein , I dont know how the world see you but i have a different vision for you 🥺, Miss U too much babuu. 🥺🤍'
@@ -65,7 +65,7 @@
         ],
         [
             'heading' => 'Babu... ek baat puchun? 🥺',
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif',
+            'gif'     => asset('gifs/note3.webp'),
             'caption' => 'note no. 03',
             'lines'   => [
                 'Babu, meri baaton ka bura toh nahi lagta na 🥺? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. I want to see you always happy 😅. 🤍'
@@ -74,7 +74,7 @@
         ],
         [
             'heading' => 'Dil se sorry babuu 🙏',
-            'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif',
+            'gif'     => asset('gifs/note4.webp'),
             'caption' => 'note no. 04',
             'lines'   => [
                 'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii babuu. 😔🥺🌷'
@@ -83,7 +83,7 @@
         ],
         [
             'heading' => "{$recipientName}… 💭",
-            'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif',
+            'gif'     => asset('gifs/note5.webp'),
             'caption' => 'note no. 05',
             'lines'   => [
                 'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔'
@@ -93,7 +93,7 @@
         [
             'type'     => 'finale',
             'heading'  => "{$recipientName} 🥺",
-            'gif'      => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3c4cHJxend5NXphZWhhajNkeG5rbDI0ejg3aGNlbWdlaWxsOWplaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3QWfMsI8IaarXxtBt6/giphy.gif',
+            'gif'      => asset('gifs/note6.webp'),
             'caption'  => 'note no. 06',
             'lines'    => [
                 'Babu, kuch bhi pareshan kare toh mujhse share kar liya kar, Im always here to listen. ❤️',
