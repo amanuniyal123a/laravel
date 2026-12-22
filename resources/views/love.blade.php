@@ -14,7 +14,7 @@
 @php
     $recipientName = 'Babbuu';
     $senderName    = 'Betuu';
-    $pageTitle     = "Mere {$recipientName} ke liye — Mera dher saara pyaar";
+    $pageTitle     = "For My Love";
     $respondUrl    = route('apology.respond');
     $accessUrl     = route('love.access');
     $eventUrl      = route('love.event');
@@ -36,9 +36,9 @@
     $forgivenState = [
         'heading'         => "Love you hamesha mera, {$recipientName} 🥹❤️",
         'caption'         => 'sirf tera 🤍',
-        'message'         => "Pyaare babu mera, love u mera babu. Hamesha tumhare saath — tera {$senderName} 🫂💖",
-        'gif'             => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGppbGRuajZudTA1NmUxaHJ1YmhzOWdxMTJpYzA4ZW55OWw1Zm9sNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/t8xgPfC5oNIRMrNooe/giphy.gif', // Jawan (Chaleya) — Happy SRK romance
-        'noteLabel'       => "Chalo ab {$senderName} ke liye ek chhota sa note likho (zaroori hai) 🥹",
+        'message'         => "Pyaare babu mera, love u mera babu. Always with You — tera {$senderName} 🫂💖",
+        'gif'             => 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3enEyNTQ3MHZzZzU1dGV0Y3dwYXltdmg3amZ6aWg3bHlrdDJ0aHp6MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ghj8H8y7AgqEia4yLH/giphy.gif', // Jawan (Chaleya) — Happy SRK romance
+        'noteLabel'       => "Add a note here ❤️❤️ ",
         'notePlaceholder' => 'Enter message here ... 🤍',
         'sendNoteLabel'   => 'Note bhejo 💌',
         'restartLabel'    => 'Phir se padho 🔁',
@@ -50,7 +50,7 @@
             'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHZpejR6bm54MmEzbDhlenhwaWtlbWY4N2ViZ3FzcTYxc2ZmMGZudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DS7jbVr1fvItO/giphy.gif',
             'caption' => 'note no. 01',
             'lines'   => [
-                'Jab tu door hoti hai na aur tujhse baat nahi ho pati, toh mera mann bahut udaas ho jata hai. 🥺😔'
+                'Jab tu door hoti hai na aur tujhse baat nahi hoti, toh mera mann bahut udaas ho jata hai. 🥺😔'
             ],
             'button'  => 'Aage padho 💌',
         ],
@@ -59,7 +59,7 @@
             'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmplNWVlbnFjeGc3amI0eTA2cTZ5bXphNDNhdmFlMTFoZWJyYjgwYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PIIfwFGypvnlS/giphy.gif',
             'caption' => 'note no. 02',
             'lines'   => [
-                'Tujhe bahut zyada miss kar raha hoon babu... Sach mein, kabhi-kabhi bas tera saath aur tujhse baatein karne ka mann karta hai. Miss U too much babuu. 🥺🤍'
+                'Tujhe bahut zyada miss kar raha hoon babu... Sach mein , I dont know how the world see you but i have a different vision for you 🥺, Miss U too much babuu. 🥺🤍'
             ],
             'button'  => 'Ek aur note 💌',
         ],
@@ -68,7 +68,7 @@
             'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnluMnMyM2ZzamR0aGY5dDd4cnkzNHpzY2g5OXhuZ2l1MmNoYjN0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1UfhN24sUnh6/giphy.gif',
             'caption' => 'note no. 03',
             'lines'   => [
-                'Babu, meri baaton ka bura toh nahi lagta na? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. Teri khushi mere liye bahut important hai. 🤍'
+                'Babu, meri baaton ka bura toh nahi lagta na 🥺? Main nahi chahta ki meri kisi bhi baat ki wajah se tujhe pareshani ho. I want to see you always happy 😅. 🤍'
             ],
             'button'  => 'Dil ki baat ❤️',
         ],
@@ -77,7 +77,7 @@
             'gif'     => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGMzNHQyd3AyNnB3b3RjdGF4dDhmOXRydndzd2NnbmkxcnZxdmllYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9mbWF6cH4hSs8/giphy.gif',
             'caption' => 'note no. 04',
             'lines'   => [
-                'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii. 🥺🌷'
+                'Babuu, agar kabhi meri kisi baat se tera dil dukha ho toh mujhe maaf kar dena. Mera intention kabhi bhi tujhe hurt karne ka nahi hota. Dil se sorry meri pyarii babuu. 😔🥺🌷'
             ],
             'button'  => 'Ek aakhri baat 🤍',
         ],
@@ -86,23 +86,26 @@
             'gif'     => 'https://media.giphy.com/media/ZVSRiOGiCOYx8WjpYs/giphy.gif',
             'caption' => 'note no. 05',
             'lines'   => [
-                'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔',
-                'Bas babu, main chahta hoon ki hum ek doosre se har baat share karein aur kabhi koi confusion ya doubt apne beech na rakhein. 🫂🤍'
+                'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔'
             ],
-            'button'  => 'Ab meri baat suno ❤️',
+            'button'  => 'Last step -> ❤️',
         ],
         [
             'type'     => 'finale',
             'heading'  => "{$recipientName} 🥺",
-            'gif'      => 'https://media.giphy.com/media/l2SpT86lEewI5YqUo/giphy.gif',
+            'gif'      => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnhzYTYzYm5nZjRmdmtxa3R6NHplNm9wMmpsZHQ0ZzF6b2o5YXg1NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/R6gvnAxj2ISzJdbA63/giphy.gif',
             'caption'  => 'note no. 06',
             'lines'    => [
-                'Babu, koi bhi baat ho jo tujhe pareshan kar rahi ho, toh please mujhse share kar lena. Main hamesha teri baat sunne ke liye hoon. ❤️',
-                'Aur haan babu, gussa toh nahi hai na mujhse? 🥺🫂'
+                'Babu, kuch bhi pareshan kare toh mujhse share kar liya kar, Im always here to listen. ❤️',
+                'Aur haan, mujhse naraz toh nahi hai na? 🥺🫂'
+
+                
+
+
             ],
             'yesLabel' => 'Love you too 🤍🫂',
             'noLabels' => [
-                'Thoda hoon 😅',
+                'Thoda hoon 🥺',
                 'Maan ja babuu… ab kya jaan logi? 🙈',
                 'Ye mera style hai… sorry bolne ka 😅',
                 'Control babuu, control… itna gussa? 🌷',
