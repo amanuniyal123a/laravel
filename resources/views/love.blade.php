@@ -93,7 +93,7 @@
         [
             'type'     => 'finale',
             'heading'  => "{$recipientName} 🥺",
-            'gif'      => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnhzYTYzYm5nZjRmdmtxa3R6NHplNm9wMmpsZHQ0ZzF6b2o5YXg1NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/R6gvnAxj2ISzJdbA63/giphy.gif',
+            'gif'      => 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3c4cHJxend5NXphZWhhajNkeG5rbDI0ejg3aGNlbWdlaWxsOWplaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3QWfMsI8IaarXxtBt6/giphy.gif',
             'caption'  => 'note no. 06',
             'lines'    => [
                 'Babu, kuch bhi pareshan kare toh mujhse share kar liya kar, Im always here to listen. ❤️',
