@@ -262,6 +262,33 @@ body.locked #app { filter: blur(8px); pointer-events: none; user-select: none; }
     color: var(--red);
 }
 
+/* Countdown UI */
+.countdown-wrap {
+    padding: 18px 0 8px;
+    text-align: center;
+}
+.countdown-label {
+    margin: 0 0 10px;
+    font-family: 'Caveat', cursive;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--blue);
+}
+.countdown-num {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--red);
+    animation: countPop 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes countPop {
+    0%   { opacity: 0; transform: scale(1.6); }
+    25%  { opacity: 1; transform: scale(1); }
+    80%  { opacity: 1; transform: scale(0.95); }
+    100% { opacity: 0; transform: scale(0.7); }
+}
+
 #app {
     position: relative;
     width: 100%;
@@ -873,6 +900,35 @@ function logEvent(eventName, details = null, slideNum = index + 1) {
 // Log initial page load
 logEvent('page_loaded', 'strict_name_popup_shown', 0);
 
+// 3 -> 2 -> 1 Countdown before revealing the letter and starting audio
+function runCountdown(seconds, onComplete) {
+    const card = $('gateForm');
+    card.innerHTML = `
+        <div class="gate-seal" aria-hidden="true">♥</div>
+        <div class="countdown-wrap">
+            <p class="countdown-label">Ready ${visitorName}? 💌</p>
+            <div class="countdown-num" id="countdownNum">${seconds}</div>
+        </div>
+    `;
+
+    let remaining = seconds;
+    const numEl = $('countdownNum');
+
+    const tick = setInterval(() => {
+        remaining--;
+        if (remaining > 0) {
+            numEl.textContent = remaining;
+            // Restart the pop animation for each number
+            numEl.style.animation = 'none';
+            void numEl.offsetWidth;
+            numEl.style.animation = '';
+        } else {
+            clearInterval(tick);
+            onComplete();
+        }
+    }, 1000);
+}
+
 // Strict Name Gate submission
 $('gateForm').addEventListener('submit', async e => {
     e.preventDefault();
@@ -911,11 +967,15 @@ $('gateForm').addEventListener('submit', async e => {
 
         if (res.ok && data.success) {
             visitorName = data.name || name;
-            $('nameGate').remove();
-            document.body.classList.remove('locked');
-            $('app').removeAttribute('aria-hidden');
-            startMusic();
-            render();
+
+            runCountdown(3, () => {
+                $('nameGate').remove();
+                document.body.classList.remove('locked');
+                $('app').removeAttribute('aria-hidden');
+                if (bgMusic) bgMusic.currentTime = 0;
+                startMusic();
+                render();
+            });
         } else {
             if (bgMusic) bgMusic.pause();
             err.textContent = data.message || 'Could not continue. Please try again.';
