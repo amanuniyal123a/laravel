@@ -134,6 +134,12 @@ return [
         'emergency' => [
             'path' => storage_path('logs/laravel.log'),
         ],
+        'love_card' => [
+            'driver' => 'daily',
+            'path'   => storage_path('logs/love_card.log'),
+            'level'  => 'info',
+            'days'   => 30,
+        ],
 
     ],
 
