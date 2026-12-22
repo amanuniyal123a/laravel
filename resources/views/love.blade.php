@@ -88,7 +88,7 @@
             'lines'   => [
                 'Ye kahawat toh sach hai yaar — "Khali dimaag shaitaan ka ghar hota hai." Shayad isi wajah se main kabhi-kabhi zyada sochne lagta hoon aur thoda ajeeb behave karne lagta hoon. 😅😔'
             ],
-            'button'  => 'Last step -> ❤️',
+            'button'  => 'Last step ❤️',
         ],
         [
             'type'     => 'finale',
@@ -98,10 +98,6 @@
             'lines'    => [
                 'Babu, kuch bhi pareshan kare toh mujhse share kar liya kar, Im always here to listen. ❤️',
                 'Aur haan, mujhse naraz toh nahi hai na? 🥺🫂'
-
-                
-
-
             ],
             'yesLabel' => 'Love you too 🤍🫂',
             'noLabels' => [
@@ -129,7 +125,10 @@
 <title>{{ $pageTitle }}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://media.giphy.com" crossorigin>
+<link rel="dns-prefetch" href="https://media.giphy.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root {
     --desk: {{ $deskColor }};
@@ -164,18 +163,8 @@ body {
     position: relative;
 }
 
-body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.09;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
 body.locked { overflow: hidden; }
-body.locked #app { filter: blur(8px); pointer-events: none; user-select: none; }
+body.locked #app { filter: blur(8px); pointer-events: none; user-select: none; will-change: filter; }
 
 /* Strict Name Gate Popup */
 .gate-backdrop {
@@ -314,8 +303,8 @@ button { cursor: pointer; border: 0; }
 button:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 [hidden] { display: none !important; }
 
-.drift { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
-.drift span { position: absolute; top: 0; user-select: none; animation: fall linear infinite; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.22)); }
+.drift { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; contain: strict; }
+.drift span { position: absolute; top: 0; user-select: none; animation: fall linear infinite; will-change: transform; }
 @keyframes fall {
     from { transform: translate3d(0, -10vh, 0) rotate(-8deg); }
     to { transform: translate3d(var(--x), 110vh, 0) rotate(12deg); }
@@ -418,6 +407,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); o
     background: linear-gradient(90deg, transparent 0 18px, rgba(181, 69, 52, 0.18) 18px 19px, transparent 19px), var(--paper);
     display: flex;
     flex-direction: column;
+    contain: layout style;
     box-shadow: 0 24px 52px rgba(0, 0, 0, 0.4), 0 1px 0 rgba(255, 255, 255, 0.82) inset;
     border-top: 1px solid rgba(44, 32, 24, 0.08);
     border-left: 1px solid rgba(44, 32, 24, 0.08);
@@ -442,6 +432,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); o
     font-size: 0.78rem;
     pointer-events: none;
     z-index: 4;
+    will-change: transform;
     animation: sealPulse 3s ease-in-out infinite;
 }
 @keyframes sealPulse {
@@ -672,6 +663,7 @@ h1 {
     pointer-events: none;
     z-index: 30;
     font-size: 1.3rem;
+    will-change: transform, opacity;
     animation: floatUp 0.9s ease-out forwards;
 }
 @keyframes floatUp {
@@ -743,7 +735,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: n
 <body class="locked">
 
 <!-- Background Music -->
-<audio id="bgMusic" src="{{ $musicUrl }}" loop preload="auto"></audio>
+<audio id="bgMusic" src="{{ $musicUrl }}" loop preload="none"></audio>
 
 <!-- Strict Name-Only Popup (opens immediately on load) -->
 <div class="gate-backdrop" id="nameGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
@@ -815,6 +807,15 @@ const fallback = 'data:image/svg+xml,' + encodeURIComponent(
 
 let index = 0, timer, paused = false, busy = false, finishTyping = null, inFinaleDone = false, activeArenaClamp = null;
 let visitorName = '';
+const preloaded = new Set();
+
+function preloadGif(url) {
+    if (!url || preloaded.has(url)) return;
+    preloaded.add(url);
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = url;
+}
 
 // Background Music Controls
 const bgMusic = $('bgMusic');
@@ -900,8 +901,9 @@ function logEvent(eventName, details = null, slideNum = index + 1) {
     }).catch(() => {});
 }
 
-// Log initial page load
+// Log initial page load & preload only the first slide GIF
 logEvent('page_loaded', 'strict_name_popup_shown', 0);
+if (slides[0]?.gif) preloadGif(slides[0].gif);
 
 // 3 -> 2 -> 1 Countdown before revealing the letter and starting audio
 function runCountdown(seconds, onComplete) {
@@ -1008,6 +1010,7 @@ function picture(src, captionText) {
     img.alt = '';
     img.loading = 'eager';
     img.decoding = 'async';
+    img.fetchPriority = 'high';
     img.onerror = () => { img.onerror = null; img.src = fallback; };
     img.src = src || fallback;
     stamp.append(img);
@@ -1098,6 +1101,7 @@ function render() {
 
     if (slide.type === 'finale') {
         finale(slide, actions);
+        preloadGif(done.gif);
     } else {
         const next = el('button', 'main', slide.button);
         next.onclick = e => {
@@ -1106,6 +1110,7 @@ function render() {
             go(index + 1);
         };
         actions.append(next);
+        if (slides[index + 1]?.gif) preloadGif(slides[index + 1].gif);
     }
 
     updateChrome(index, false);
@@ -1287,13 +1292,18 @@ function confetti() {
     });
 }
 
+const driftFrag = document.createDocumentFragment();
 for (let i = 0; i < 18 && !calm; i++) {
     const s = el('span', '', floaters[i % floaters.length]);
     const duration = 9 + Math.random() * 9;
     s.style.cssText = `left:${4 + Math.random() * 90}%;font-size:${13 + Math.random() * 9}px;opacity:${0.22 + Math.random() * 0.43};animation-duration:${duration}s;animation-delay:-${Math.random() * duration}s;--x:${Math.random() * 60 - 30}px`;
-    $('drift').append(s);
+    driftFrag.append(s);
 }
-slides.forEach(() => $('dots').append(el('i')));
+$('drift').append(driftFrag);
+
+const dotsFrag = document.createDocumentFragment();
+slides.forEach(() => dotsFrag.append(el('i')));
+$('dots').append(dotsFrag);
 
 $('letter').addEventListener('click', e => {
     if (!e.target.closest('button, textarea, label, .stamp') && finishTyping) finishTyping();
@@ -1325,7 +1335,7 @@ window.addEventListener('resize', () => {
     const canvas = $('burst');
     if (canvas) { canvas.width = innerWidth; canvas.height = innerHeight; }
     if (activeArenaClamp) activeArenaClamp();
-});
+}, { passive: true });
 
 window.addEventListener('keydown', e => {
     if (!visitorName || document.activeElement?.tagName === 'TEXTAREA') return;
